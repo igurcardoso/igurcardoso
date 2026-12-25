@@ -27,5 +27,8 @@ Engenheiro de Software que implanta sistema em fazenda, treina a equipe, testa a
 ## Contato / Contact
 
 - LinkedIn: https://www.linkedin.com/in/igurcardoso/
+- GitHub: https://github.com/igurcardoso
+- Instagram: https://www.instagram.com/igurcardosoo/
 - E-mail: igor.cardosoofc@gmail.com
+- WhatsApp: +55 (75) 98155-4294
 - Petrolina/PE, Brasil
