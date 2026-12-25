@@ -1,39 +1,31 @@
 # Igor Cardoso Silva
 
-**Engenheiro de Software** que trabalha com implantação, treinamento, testes e validação de sistema para fazendas na **Vero By Origo**, em Petrolina/PE.
+**Software Engineer — Implementation, Training, QA & Validation | AgTech SaaS**
 
-Eu vou até o cliente, ensino a equipe a usar o sistema, testo as atualizações antes de liberar, anoto erros e melhorias e transformo o que acontece na fazenda em pedido claro para a equipe de desenvolvimento.
+I deploy farm-management software with client teams, train users, test updates before release, report bugs and requirements daily, and turn real field practice into clear demands for development teams.
 
-## O que eu sei fazer
+**Stack:** TypeScript, JavaScript, Next.js, React, Node.js, NestJS, Prisma, PostgreSQL, Python, Django, SQL, C, Git/GitHub.
 
-- Implantar sistema e treinar equipe
-- Testar atualização e validar se está pronta
-- Dar suporte técnico e ouvir o cliente
-- Programar em TypeScript, JavaScript, Python, SQL e C
-- Criar sites e sistemas com Next.js, React, Node.js, NestJS e Django
-- Trabalhar com banco de dados PostgreSQL
+**Languages:** Portuguese native · English advanced, self-taught · Russian basic, self-taught and improving.
 
-## Meus projetos aqui
+**Education:** B.Sc. Software Engineering, UniCesumar (2026) · Computer Technician, IF Baiano (2024).
 
-- **calculadora-media-alunos** — programa em C que recebe a nota e diz se o aluno passou, ficou de recuperação ou reprovou.
-- **menu-mcdonalds-c** — programa em C com menu de opções usando `switch`.
-- **calculadoraIMC** — calculadora de índice de massa corporal.
-- **CEP** — busca de endereço pelo CEP.
-- **Django-Atendimento** — sistema de atendimento feito com Django.
+---
 
-## Formação
+## Em português, bem simples
 
-- Bacharel em Engenharia de Software — UniCesumar, 2026
-- Técnico em Informática — IF Baiano, 2024
-- Assistente Administrativo — SENAI, 2023
+Engenheiro de Software que implanta sistema em fazenda, treina a equipe, testa atualização antes de liberar, anota erro e melhoria e transforma o que acontece no campo em pedido claro pra equipe de desenvolvimento.
 
-## Idiomas
+## Projetos / Projects
 
-- Português: nativo
-- Inglês: avançado, aprendi sozinho
-- Russo: básico, aprendendo sozinho
+- **calculadora-media-alunos** — programa em C: digita a nota e ele diz se passou, recuperação ou reprovou.
+- **menu-mcdonalds-c** — programa em C com menu usando `switch`.
+- **calculadoraIMC** — digita peso e altura, ele calcula o IMC.
+- **CEP** — digita o CEP, ele mostra o endereço completo.
+- **Django-Atendimento** — sistema de atendimento em Python/Django.
 
-## Contato
+## Contato / Contact
 
 - LinkedIn: https://www.linkedin.com/in/igurcardoso/
 - E-mail: igor.cardosoofc@gmail.com
+- Petrolina/PE, Brasil
